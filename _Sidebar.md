@@ -8,7 +8,7 @@
 
 * [K210 Maixbit Port Process Documentation](./K210-Maixbit-Port-Process-Documentation)
 
-# Getting Started
+# Getting Started with K210
 
 * [How to setup Kendryte RISC V GNU Compiler Toolchain (Ubuntu)](./How-to-setup-Kendryte-RISC-V-GNU-Compiler-Toolchain-(Ubuntu))
 
