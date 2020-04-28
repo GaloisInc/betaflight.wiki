@@ -1,12 +1,12 @@
 * [Home](./Home)
 ----
-# Kendryte
+# Kendryte Links
 
-* Kendryte in GitHub: <https://github.com/kendryte>
-* K210 Demo Examples: <https://github.com/kendryte/kendryte-standalone-demo>
-* Kendryte Toolchain: <https://github.com/kendryte/kendryte-gnu-toolchain>
-* Documentation, Schematic, SDK: <https://kendryte.com/downloads/>
-* Unofficial Memory Map for K210: <https://github.com/laanwj/k210-sdk-stuff/blob/master/doc/memory_map.md>
+* [Kendryte's GitHub](https://github.com/kendryte)
+* [K210 Demo Examples](https://github.com/kendryte/kendryte-standalone-demo)
+* [Kendryte Toolchain](https://github.com/kendryte/kendryte-gnu-toolchain)
+* [Documentation, Schematic, SDK](https://kendryte.com/downloads/)
+* [Unofficial Memory Map for K210](https://github.com/laanwj/k210-sdk-stuff/blob/master/doc/memory_map.md)
 
 # Port Process
 
