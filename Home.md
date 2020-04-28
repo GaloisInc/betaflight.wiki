@@ -1,4 +1,4 @@
-Welcome to the betaflight wiki for porting Sipeed MAix BiT for Kendryte K210!
+Welcome to the  wiki for porting Betaflight for Kendryte K210 and Sipeed MAix BiT!
 
 Developers: 
 
