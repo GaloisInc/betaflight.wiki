@@ -1,6 +1,8 @@
-# Useful Links for the Kendryte 210
+Useful Links for the Kendryte 210
+================================
 
-# Kendryte Official Repositories
+Kendryte Official Repositories
+================================
 
   - Kendryte Repo GitHub: <https://github.com/kendryte>
   - K210 Demo Examples: <https://github.com/kendryte/kendryte-standalone-demo>
