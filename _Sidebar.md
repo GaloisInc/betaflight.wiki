@@ -24,3 +24,5 @@
 # Betaflight Documentation
 
 * [Configuration](https://github.com/betaflight/betaflight/blob/master/docs/development/Configuration%20Storage.md)
+
+* [Configuration Format](https://github.com/betaflight/betaflight/blob/master/docs/development/Configuration%20Format.md)
