@@ -7,10 +7,7 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md",
-      "Links-for-Kendryte's-k210-mcu.md",
-      "Building--a-Demo-Binary-and-Flashing-K210-Using-the-Kflash-Utility.md",
-      "Debugging-Serial-Output-with-Minicom.md"
+      "Home.md"
     ]
   },
   "separator": ":-",
