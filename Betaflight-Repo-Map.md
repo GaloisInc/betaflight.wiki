@@ -1,5 +1,6 @@
 # The purpose of this document
 Betaflight is a large open-source software project that supports dozens of flight controllers. The project has been around for years, with thousands of commits from hundreds of volunteer developers. Because of the sheer scale of the project the Betaflight repo is quite complex, and can take some time to become familiar with.
+
 The purpose of this document, and its ‘sub-documents’, is to give the user a general understanding of what can be found where within the repo. This document will begin by describing the basic file structure of the repo from the top-down perspective. Additional ‘sub-documents’ are provided to give users more detail about individual folders and files.
 
 # The top level folders
