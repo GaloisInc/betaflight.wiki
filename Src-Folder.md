@@ -5,7 +5,7 @@ This document is meant to describe the sub-folders found within Src. There are f
 # Sub-folders
 
 ### Link
-This folder contains linker scripts (.ld files) for each of the microcontroller models supported by Betaflight. These linker scripts describe the location and size of blocks of memory in the target. You can use it to describe which memory regions may be used by the linker, and which memory regions it must avoid.
+This folder contains linker scripts (.ld files) for each of the microcontroller models supported by Betaflight. These linker scripts describe the location and size of blocks of memory in the target. They can be used to describe which memory regions may be used by the linker, and which memory regions it must avoid.
 This is also where we have placed the linker script for the K210 (riscv_flash_k210_128k.ld). See the riscv_flash_k210_128k.ld document for more information.
 
 ### Test
