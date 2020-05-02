@@ -18,4 +18,5 @@ This is also a very important folder - it includes all of the project's .c sourc
 ### Makefile: 
 This isn’t a folder persay, but it is just as important as any of the folders listed above. This is Betaflight’s top-level Makefile - it is used to build executable files for the dozens of supported flight controller models. As mentioned above, Betaflight employs tree-like hierarchical structure during the make process. During the make process, execution is routed through several makefile fragments - other .mk files used to accomplish specific tasks during the make process. These files are called from this top-level makefile. The top-level makefile is responsible for the overall execution flow of the make process - i.e. everything starts and ends here. It’s quite large, so please see the makefile sub-document for more details.
 
+
 This is the end of the top-level discussion of Betaflight’s repo hierarchy. For more information about any of the folders above (including information about each folder’s sub-folders), please follow the hyperlink for each folder, or see the wiki sidebar for direct access.
