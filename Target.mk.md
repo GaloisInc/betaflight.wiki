@@ -44,4 +44,4 @@ TARGET_SRC = \
             drivers/vtx_rtc6705.c
 ```
 
-It can be helpful to look at other board’s target.mk files to become more familiar with the contents.
+It can also be helpful to look at other board’s target.mk files to become more familiar with the contents.
