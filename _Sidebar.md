@@ -46,3 +46,7 @@
 
 * [Useful Linux and Git Commands](./Useful-Linux-and-Git-Commands)
 
+# RISC-V 
+
+* [RISC-V Assembler Reference](https://rv8.io/asm.html)
+* [RISC-V Assembly Programmer's Manual](https://github.com/riscv/riscv-asm-manual/blob/master/riscv-asm.md)
