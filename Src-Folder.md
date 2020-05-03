@@ -32,12 +32,12 @@ This important folder contains all of Betaflight’s .c source code. It is proba
 
 * **Target**: This is another folder developers will visit quite often. Within this folder there is a sub-folder for each flight control board (AKA flight controller) that is supported by Betaflight. We created the ‘MAIXBIT’ folder for our RISC-V board. Within each board’s folder there are (at least) the same three files:
   * Target.c
-  * Target.h
+  * [Target.h](https://github.com/GaloisInc/betaflight/wiki/Target.h)
   * [Target.mk](https://github.com/GaloisInc/betaflight/wiki/Target.mk)
 
 Visit the hyperlinks above for more details about each.
 
-Also, at the bottom of the ‘target’ folder there is a file called ‘common_pre.h’. This file is used to set certain flags based on enabled features within Betaflight. Basically this file provides a standard list of features to Betaflight, which will then be included in the final executable. For more information see the common_pre.h document: dummy/url/here
+Also, at the bottom of the ‘target’ folder there is a file called ‘common_pre.h’. This file is used to set certain flags based on enabled features within Betaflight. Basically this file provides a standard list of features to Betaflight, which will then be included in the final executable. For more information see the [common_pre.h](https://github.com/GaloisInc/betaflight/wiki/common_pre.h) document.
 
 * **Main.c**: This is an important standalone file within main. This is Betaflight’s main loop. Basically, this is where program execution begins on board power-up, and where it stays until the board is powered down. The file itself is short, but it provides access to every piece of code needed to keep the drone in the sky.
 
