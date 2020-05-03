@@ -33,7 +33,7 @@ This important folder contains all of Betaflight’s .c source code. It is proba
 * **Target**: This is another folder developers will visit quite often. Within this folder there is a sub-folder for each flight control board (AKA flight controller) that is supported by Betaflight. We created the ‘MAIXBIT’ folder for our RISC-V board. Within each board’s folder there are (at least) the same three files:
   * Target.c
   * Target.h
-  * Target.mk
+  * [Target.mk](https://github.com/GaloisInc/betaflight/wiki/Target.mk)
 
 Visit the hyperlinks above for more details about each.
 
