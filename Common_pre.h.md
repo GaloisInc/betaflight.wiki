@@ -86,4 +86,4 @@ Feature flags can also be activated based on the computing capacity of the fligh
 
 _Note: As per the instruction of Betaflight devs, this file should not be modified. But it's useful to see what features you can activate or deactivate in your custom build._
 
-However, there is a file where developers may enable more flags or disable flags enabled in common_pre.h. This can be done within the target’s unique target.h file, located in src/main/target/\<Target_Flight_Controller>/target.h. For more details about target.h please refer to the target.h document dummy/URL/here.
+However, there is a file where developers may enable more flags or disable flags enabled in common_pre.h. This can be done within the target’s unique target.h file, located in src/main/target/\<Target_Flight_Controller>/target.h. For more details about target.h please refer to the [target.h](https://github.com/GaloisInc/betaflight/wiki/Target.h) document.
