@@ -38,6 +38,7 @@
 
     * [target.mk](https://github.com/GaloisInc/betaflight/wiki/Target.mk)
 
+    * [target.h](https://github.com/GaloisInc/betaflight/wiki/Target.h)
 
     * [common_pre.h](https://github.com/GaloisInc/betaflight/wiki/Common_pre.h)
 
