@@ -21,6 +21,7 @@
 # Debug
 
 * [Debugging Serial Output with Minicom](./Debugging-Serial-Output-with-Minicom)
+* [Using JTAG and OpenOCD](https://github.com/GaloisInc/betaflight/wiki/Using-20-Pin-JTAG-and-OpenOCD)
 
 # Betaflight Specific
 
