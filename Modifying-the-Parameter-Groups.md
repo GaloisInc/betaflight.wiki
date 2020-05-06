@@ -1,0 +1,1 @@
+How to modify the Parameter Groups to accomodate k210
