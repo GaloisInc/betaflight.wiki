@@ -1,0 +1,1 @@
+How to use JTAG and OpenOCD to debug k210
