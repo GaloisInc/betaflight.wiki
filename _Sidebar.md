@@ -43,6 +43,13 @@
 
     * [common_pre.h](https://github.com/GaloisInc/betaflight/wiki/Common_pre.h)
 
+  * Make folder
+    * [MAIXBIT.mk](https://github.com/GaloisInc/betaflight/wiki/MAIXBIT.mk)
+
+    * [source.mk](https://github.com/GaloisInc/betaflight/wiki/source.mk)
+
+    * [targets.mk](https://github.com/GaloisInc/betaflight/wiki/targets.mk)
+
 # General 
 
 * [Useful Linux and Git Commands](./Useful-Linux-and-Git-Commands)
