@@ -1,6 +1,38 @@
 
 ## 05/12/20
 
+Need to find DEFIO and TAGs and adjust for RISCV
+bus_spi_pinconfig.c line 395
+```
+
+			.device = SPIDEV_K210,
+//			.reg = SPIK210,
+//			.sckPins = {
+//				{ DEFIO_TAG_E(PA5), GPIO_AF8_SPI6 },
+//				{ DEFIO_TAG_E(PB3), GPIO_AF8_SPI6 },
+//			},
+//			.misoPins = {
+//				{ DEFIO_TAG_E(PA6), GPIO_AF8_SPI6 },
+//				{ DEFIO_TAG_E(PB4), GPIO_AF8_SPI6 },
+//			},
+//			.mosiPins = {
+//				{ DEFIO_TAG_E(PA7), GPIO_AF8_SPI6 },
+//				{ DEFIO_TAG_E(PB5), GPIO_AF8_SPI6 },
+//			},
+//			.rcc = RCC_APB4(SPI6),
+
+
+
+
+
+bus_spi.c
+```
+ line 56 Needs to be configured with the correct values
+{SPIDEV_RISCV_K210, IO_TAG(SPI4_SCK_PIN), IO_TAG(SPI4_MISO_PIN), IO_TAG(SPI4_MOSI_PIN), SPI4_TX_DMA_OPT, SPI4_RX_DMA_OPT }
+```
+
+
+
 * settings.c - Need to add potentially RISCV stuff
 
 * config.h:59:33: error: 'TARGET_BOARD_IDENTIFIER'
