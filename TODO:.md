@@ -1,6 +1,8 @@
 
 ## 05/12/20
 
+* settings.c - Need to add potentially RISCV stuff
+
 * config.h:59:33: error: 'TARGET_BOARD_IDENTIFIER'
 
 Notes: The above is related to the whole PG definded in config.h
