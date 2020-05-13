@@ -1,7 +1,23 @@
 
 ## 05/12/20
 
-Need to find DEFIO and TAGs and adjust for RISCV
+
+* drivers/bus_spi.c Line 119
+
+Add a spi device 
+
+```
+
+	case SPIDEV_K210:
+#if defined(USE_SPI_DEVICE_K210)
+		spiInitDevice(device, leadingEdge);
+		return true;
+#else
+		break;
+```
+
+
+* Need to find DEFIO and TAGs and adjust for RISCV
 bus_spi_pinconfig.c line 395
 
 ```
@@ -30,8 +46,10 @@ bus_spi_pinconfig.c line 395
 bus_spi.c
 
 ```
- line 56 Needs to be configured with the correct values
+
+ * line 56 Needs to be configured with the correct values
 {SPIDEV_RISCV_K210, IO_TAG(SPI4_SCK_PIN), IO_TAG(SPI4_MISO_PIN), IO_TAG(SPI4_MOSI_PIN), SPI4_TX_DMA_OPT, SPI4_RX_DMA_OPT }
+
 
 ```
 
