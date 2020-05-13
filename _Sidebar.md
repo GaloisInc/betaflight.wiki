@@ -1,10 +1,6 @@
 * [Home](./Home)
 
-----
-# TODO:
-
 * [TODO](https://github.com/GaloisInc/betaflight/wiki/TODO:)
-
 ----
 # Kendryte Links
 
