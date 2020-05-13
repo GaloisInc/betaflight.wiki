@@ -10,3 +10,5 @@
 
 * system.h:84:34: error: unknown type name 'IRQn_Type'
 
+* void registerExtiCallbackHandler(IRQn_Type irqn, extiCallbackHandlerFunc *fn
+
