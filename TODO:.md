@@ -3,6 +3,7 @@
 
 Need to find DEFIO and TAGs and adjust for RISCV
 bus_spi_pinconfig.c line 395
+
 ```
 
 			.device = SPIDEV_K210,
@@ -21,16 +22,18 @@ bus_spi_pinconfig.c line 395
 //			},
 //			.rcc = RCC_APB4(SPI6),
 
+```
 
 
 
 
 bus_spi.c
+
 ```
  line 56 Needs to be configured with the correct values
 {SPIDEV_RISCV_K210, IO_TAG(SPI4_SCK_PIN), IO_TAG(SPI4_MISO_PIN), IO_TAG(SPI4_MOSI_PIN), SPI4_TX_DMA_OPT, SPI4_RX_DMA_OPT }
-```
 
+```
 
 
 * settings.c - Need to add potentially RISCV stuff
@@ -40,6 +43,7 @@ bus_spi.c
 Notes: The above is related to the whole PG definded in config.h
 
 ```
+
 PG_DECLARE(pilotConfig_t, pilotConfig);
 
 typedef struct systemConfig_s {
@@ -58,6 +62,7 @@ typedef struct systemConfig_s {
 } systemConfig_t;
 
 ```
+
 
 * io_def_generated.h:1319:4: warning: #warning "No pins are defined
 
