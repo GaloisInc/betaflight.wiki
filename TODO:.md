@@ -23,6 +23,7 @@ typedef struct systemConfig_s {
     uint8_t enableStickArming; // boolean that determines whether stick arming can be used
 } systemConfig_t;
 
+```
 
 * io_def_generated.h:1319:4: warning: #warning "No pins are defined
 
@@ -30,4 +31,3 @@ typedef struct systemConfig_s {
 
 * void registerExtiCallbackHandler(IRQn_Type irqn, extiCallbackHandlerFunc *fn
 
-```
