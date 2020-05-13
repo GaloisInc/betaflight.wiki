@@ -47,7 +47,7 @@
     * [common_pre.h](https://github.com/GaloisInc/betaflight/wiki/Common_pre.h)
 
   * Make folder
-    * [MAIXBIT.mk](https://github.com/GaloisInc/betaflight/wiki/MAIXBIT.mk)
+    * [RISCV_K210](https://github.com/GaloisInc/betaflight/wiki/MAIXBIT.mk)
 
     * [source.mk](https://github.com/GaloisInc/betaflight/wiki/source.mk)
 
