@@ -1,9 +1,13 @@
 
+## 05/13/20
+
+
+
 ## 05/12/20
 
 system.h
 
-* need to adjust setting to accommodate riscvk210 - potenrially need custom riscvk210 system file
+* need to adjust setting to accommodate riscvk210 - potentially need custom riscvk210 system file
 
 * drivers/bus_spi.c Line 119
 
