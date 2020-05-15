@@ -1,6 +1,6 @@
 * [Home](./Home)
 
-* [Change Log](https://github.com/GaloisInc/betaflight/wiki/TODO:)
+* [Change Log](https://github.com/GaloisInc/betaflight/wiki/Chnage-Log:)
 ----
 # Kendryte Links
 
