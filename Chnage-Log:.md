@@ -1,3 +1,14 @@
+## 05/18/20
+*Ruben*
+- Commented initial flash and spi test in main.c. It had same address as config so it would erase sector at every boot up. Will change flash address and uncomment it in next push
+- Uncommented more BT code
+- Cleaned up debug verbose
+- Improved runner.sh - it will automatically git bin filename, pull kendryte-toolchain if missing on host, install minicom if missing on host
+
+Pending
+- change flash address and uncomment it in next push in main.c to test flash
+- runner.sh - pull kflash from git if missing on host
+- Uncommented more BT code
 
 ## 05/14/20
 
