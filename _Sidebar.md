@@ -57,6 +57,7 @@
 # General 
 
 * [Useful Linux and Git Commands](./Useful-Linux-and-Git-Commands)
+* [Programming Embedded Systems](https://www.oreilly.com/library/view/programming-embedded-systems/0596009836/ch04.html)
 
 # RISC-V 
 
