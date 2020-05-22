@@ -13,7 +13,7 @@
 # Port Process
 
 * [K210 Maixbit Port Process Documentation](./K210-Maixbit-Port-Process-Documentation)
-
+* [PG Config Flow](./PG-Config-Flow)
 # Getting Started with K210
 
 * [How to setup Kendryte RISC V GNU Compiler Toolchain (Ubuntu)](./How-to-setup-Kendryte-RISC-V-GNU-Compiler-Toolchain-(Ubuntu))
