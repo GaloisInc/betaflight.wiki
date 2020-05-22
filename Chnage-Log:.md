@@ -1,3 +1,15 @@
+## 05/22/20
+*Ruben*
+- Fixed flash write logic - it will now write config file to flash correctly and when board resets, it will find config and not write again
+- Removed FLASH and FLASH_CONFIG ref in the ld file
+- Fixed the correct CRC check value
+- changed EEPROM_SIZE from 1MB to 4kB
+
+Pending
+- runner.sh - pull kflash from git if missing on host
+- Continue to merge
+- Uncommented more BT code
+
 ## 05/21/20
 *Ruben*
 - Fixed riscv_k210_entry_user.c - since BT main.c has no input arguments
