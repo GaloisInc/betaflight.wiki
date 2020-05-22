@@ -1,3 +1,14 @@
+## 05/21/20
+*Ruben*
+- Fixed riscv_k210_entry_user.c - since BT main.c has no input arguments
+- merged Makefile from riscv_blink_led
+- merged mcu/MAIXBIT.mk from riscv_blink_led
+- Fixed bug in runner.sh - BIN_FILE was not being defined correctly
+
+Pending
+- runner.sh - pull kflash from git if missing on host
+- Uncommented more BT code
+
 ## 05/18/20
 *Ruben*
 - Commented initial flash and spi test in main.c. It had same address as config so it would erase sector at every boot up. Will change flash address and uncomment it in next push
