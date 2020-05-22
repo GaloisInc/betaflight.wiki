@@ -128,7 +128,7 @@ PG_DECLARE(pilotConfig_t, pilotConfig);
 * void registerExtiCallbackHandler(IRQn_Type irqn, extiCallbackHandlerFunc *fn
 
 ## 05/7/20
-*Eric* - (Config storage changes) - Compiler errors fixed, Linker errors fixed, executable builds!
+*Eric* - (PG config storage changes) - Compiler errors fixed, Linker errors fixed, executable builds!
 
 - target.h
   - Line 32: Defined SPI1 variable using address from STM32F1 board (placeholder value)
@@ -150,7 +150,7 @@ PG_DECLARE(pilotConfig_t, pilotConfig);
   - Line 431: Added 'MAIXBIT' and dummy IOConfigGPIO() function to if statement
 
 ## 05/6/20
-*Eric* - (Config storage changes) - Getting compiler errors
+*Eric* - (PG config storage changes) - Getting compiler errors
 
 - drivers/flash.c
   - Line 94: Commented spiPreinitRegister();
@@ -163,7 +163,7 @@ PG_DECLARE(pilotConfig_t, pilotConfig);
   - Line 242: Modified arguement of spiBusSetDivisor from: (busDevice_t *bus, uint16_t divisor) to: (busDevice_t *bus, SPIClockDivider_e divisor) to match function prototype in bus_spi.h.
 
 ## 05/2/20
-*Eric* - (Config storage changes)
+*Eric* - (PG config storage changes)
 
 - target.h
   - Line 31: Added #define USE_QUADSPI
@@ -181,7 +181,7 @@ PG_DECLARE(pilotConfig_t, pilotConfig);
   - Line 436: Added printf statement
 
 ## 04/29/20
-*Eric* - (Config storage changes - Program enters init() through main.c now)
+*Eric* - (PG config storage changes - Program enters init() through main.c now)
 
 - riscv_flash_k210_128k.ld
   - Line 160: Moved .pg_registry, .pg_resetdata sections below .fini_arrray section
@@ -191,7 +191,7 @@ PG_DECLARE(pilotConfig_t, pilotConfig);
   - Line 38: Uncommented init() call
 
 ## 04/28/20
-*Eric* - (Config storage changes - Program executes on board now)
+*Eric* - (PG config storage changes - Program executes on board now)
 
 - main.c
   - Line 24: Added #include <unistd.h>
@@ -203,7 +203,7 @@ PG_DECLARE(pilotConfig_t, pilotConfig);
   - Line 76: Commented .pg_resetdata section
 
 ## 04/24/20
-*Eric* - (Config storage changes - Program builds now)
+*Eric* - (PG config storage changes - Program builds now)
 
 - source.mk
   - Uncommented in COMMON_SRC:
@@ -224,7 +224,7 @@ PG_DECLARE(pilotConfig_t, pilotConfig);
 
 
 ## 04/22/20
-*Eric* - (Config storage changes)
+*Eric* - (PG config storage changes)
 
 - source.mk
   - Uncommented in COMMON_SRC:
@@ -252,7 +252,7 @@ PG_DECLARE(pilotConfig_t, pilotConfig);
     - Commented most of the file, except for functions needed for compilation
 
 ## 04/21/20
-*Eric* - (Config storage changes)
+*Eric* - (PG config storage changes)
 
 - source.mk
   - Commented:
@@ -278,7 +278,7 @@ PG_DECLARE(pilotConfig_t, pilotConfig);
         linker during linking process).
 
 ## 04/20/20
-*Eric* - (Config storage changes)
+*Eric* - (PG config storage changes)
 
 - config_eeprom.c
   - Line 25: Added #include <stdio.h> for printf statement.
