@@ -9,7 +9,7 @@
 * [Kendryte RISCV Toolchain](https://github.com/kendryte/kendryte-gnu-toolchain)
 * [Documentation, Schematic, SDK](https://kendryte.com/downloads/)
 * [Unofficial Memory Map for K210](https://github.com/laanwj/k210-sdk-stuff/blob/master/doc/memory_map.md)
-* [Flash Memory on MaixBit](http://www.elm-tech.com/en/products/spi-flash-memory/gd25lq128/gd25lq128.pdf)
+* [Flash Memory Datasheet on MaixBit](http://www.elm-tech.com/en/products/spi-flash-memory/gd25lq128/gd25lq128.pdf)
 
 # Port Process
 
