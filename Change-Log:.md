@@ -1,3 +1,13 @@
+## 05/23/20
+*Ruben*
+- Renamed riscv_flash_k210_128k.ld to riscv_flash_k210.ld 
+- Renamed make/mcu/MAIXBIT.mk to make/mcu/RISCV_K210.mk
+- Replaced references of MAIXBIT to RISCV_K210 (but not in all cases was this required)
+- Replaced references of MAIXBIT_TARGETS to RISCV_K210_TARGETS
+- runner.sh will pull kflash if missing
+- code cleanup
+
+
 ## 05/22/20
 *Ruben*
 - Fixed flash write logic - it will now write config file to flash correctly and when board resets, it will find config and not write again
