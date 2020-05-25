@@ -39,7 +39,21 @@ set spi clk rate
          * e.2.1 which will supend pwm or ppm
       * e.3. writeUnmodifiedConfigToEEPROM will call writeConfigToEEPROM which goes to config_eeprom.c
          * 5.e.3.1 which will call writeSettingsToEEPROM which goes to config_eeprom.c
-         * 5.e.3.x include the steps from config_streamer.c
+           * 5.e.3.1.a from config_streamer.c will call config_streamer_init, return to writeSettingsToEEPROM in config_eeprom.c
+           * 5.e.3.1.b next, writeSettingsToEEPROM will call config_streamer_start from config_streamer.c, return to writeSettingsToEEPROM
+           * 5.e.3.1.c next, writeSettingsToEEPROM will call config_streamer_write from config_streamer.c to write the PG file header to EEPROM
+             * 5.e.3.1.c.1 config_streamer_write will call write_word from config_streamer.c
+             * 5.e.3.1.c.2 if the RISCV-K210 is the target, write_word will call flash_write_data from flash_riscv_k210.c (this is the Kendryte API function), return to config_streamer_write, then to writeSettingsToEEPROM
+           * 5.e.3.1.d writeSettingsToEEPROM will call the macro PG_FOREACH(reg)
+             * 5.e.3.1.d.1 Still within writeSettingsToEEPROM, PG_FOREACH(reg) will call config_streamer_write (which then calls write_word and flash_write_data as described in 5.e.3.1.c.1 and 5.e.3.1.c.2). Here, we are invoking the PG_FOREACH(reg) macro to write the individual PGs from flash to EEPROM. After each PG has been processed, return to writeSettingsToEEPROM.
+           * 5.e.3.1.e next, writeSettingsToEEPROM will call config_streamer_write again, this time to write the PG file footer to EEPROM, and return to writeSettingsToEEPROM once complete
+           * 5.e.3.1.f next, writeSettingsToEEPROM will call config_streamer_write again, to write the inverted CRC in big endian format to EEPROM. Return to return to writeSettingsToEEPROM once complete
+           * 5.e.3.1.g writeSettingsToEEPROM will call config_streamer_flush from config_streamer.c
+             * 5.e.3.1.g.1 config_streamer_flush calls write_word and flash_write_data as described in 5.e.3.1.c.1 and 5.e.3.1.c.2. Return to writeSettingsToEEPROM once complete
+           * 5.e.3.1.h writeSettingsToEEPROM will call config_streamer_finish from config_streamer.c
+             * 5.e.3.1.h.1 if the macro CONFIG_IN_EXTERNAL_FLASH is defined (as it is when RISCV-K210 is the target), config_streamer_finish will call flashFlush from flash.c. If all is correct config_streamer_finish should return 0. Return to config_streamer_finish and writeSettingsToEEPROM once complete
+           * 5.e.3.1.i Back in writeSettingsToEEPROM, we check if config_streamer_finish returned 0. If so, Success == 1. If not, Success == 0.
+           * 5.e.3.1.j If all the above executes correctly writeSettingsToEEPROM will now return Success to writeConfigToEEPROM
 6. from writeConfigToEEPROM in config_eeprom.c - will call loadEEPROMFromExternalFlash in config_eeprom.c
    * a. read flash from the starting address
       * a.1. return to writeConfigToEEPROM in config_eeprom.c
