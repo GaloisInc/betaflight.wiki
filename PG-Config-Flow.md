@@ -43,7 +43,7 @@ set spi clk rate
            * 5.e.3.1.b next, writeSettingsToEEPROM will call config_streamer_start from config_streamer.c, return to writeSettingsToEEPROM
            * 5.e.3.1.c next, writeSettingsToEEPROM will call config_streamer_write from config_streamer.c to write the PG file header to EEPROM
              * 5.e.3.1.c.1 config_streamer_write will call write_word from config_streamer.c
-             * 5.e.3.1.c.2 if the RISCV-K210 is the target, write_word will call flash_write_data from flash_riscv_k210.c (this is the Kendryte API function), return to config_streamer_write, then to writeSettingsToEEPROM
+             * 5.e.3.1.c.2 if the RISCV-K210 is the target, write_word will call flash_write_data from flash_riscv_k210.c (this is a Kendryte API function), return to config_streamer_write, then to writeSettingsToEEPROM
            * 5.e.3.1.d writeSettingsToEEPROM will call the macro PG_FOREACH(reg)
              * 5.e.3.1.d.1 Still within writeSettingsToEEPROM, PG_FOREACH(reg) will call config_streamer_write (which then calls write_word and flash_write_data as described in 5.e.3.1.c.1 and 5.e.3.1.c.2). Here, we are invoking the PG_FOREACH(reg) macro to write the individual PGs from flash to EEPROM. After each PG has been processed, return to writeSettingsToEEPROM.
            * 5.e.3.1.e next, writeSettingsToEEPROM will call config_streamer_write again, this time to write the PG file footer to EEPROM, and return to writeSettingsToEEPROM once complete
