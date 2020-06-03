@@ -15,7 +15,7 @@ This file is a running log of our port process for the K210, and will be helpful
 * Store in make/mcu/MAIXBIT.mk
 * Add Maixbit board to targets.mk (make/targets.mk):
 
-![](https://github.com/GaloisInc/betaflight/blob/capstone-port/capstone/docs/Images/port_process/Port0.png)
+![](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/port_process/Port0.png)
 
 * Add K210 linker script to project directory (src/link/riscv_flash_k210_128k.ld)
 
