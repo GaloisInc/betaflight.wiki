@@ -23,7 +23,7 @@ This file is a running log of our port process for the K210, and will be helpful
 
 * Add Maixbit board to OpenOCD makefile (make/openocd.mk):
 
-![](https://github.com/GaloisInc/betaflight/blob/capstone-port/capstone/docs/Images/port_process/Port1.png)
+![](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/port_process/Port1.png)
 
 ## March 29, 2020
 
@@ -34,15 +34,15 @@ Download and install Kendryte’s RISC-V toolchain
 
 * Modify BF Makefile to point to Kendryte’s RISC-V toolchain:
 
-![](https://github.com/GaloisInc/betaflight/blob/capstone-port/capstone/docs/Images/port_process/Port2.png)
+![](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/port_process/Port2.png)
 
 * Add flag for EEPROM memory configuration into MAIXBIT.mk:
 
-![](https://github.com/GaloisInc/betaflight/blob/capstone-port/capstone/docs/Images/port_process/Port3.png)
+![](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/port_process/Port3.png)
 
 * Add flag for memory configuration to target.h (src/main/target/MAIXBIT/target.h):
 
-![](https://github.com/GaloisInc/betaflight/blob/capstone-port/capstone/docs/Images/port_process/Port4.png)
+![](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/port_process/Port4.png)
 
 Added K210 BSP folder to BF directory (lib/main/RISCV_K210/bsp)
 
