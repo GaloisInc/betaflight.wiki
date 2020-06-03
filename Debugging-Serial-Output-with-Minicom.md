@@ -20,7 +20,7 @@ Next configure minicom by typing:
 
 Which turns your terminal view into this:
 
-![](hhttps://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/debugging/minicom/minicom2.png)
+![](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/debugging/minicom/minicom2.png)
 
 Using the arrow keys and the enter key to confirm your selections select “Serial port setup” this will bring up a window that lets you set the port used and the baudrate. Make sure you set the port to the one your device is connected to and that the baudrate is 115200 (for the Kendryte K210 at least). Press “A” to begin editing the line for Serial Device, when done press enter.
 
