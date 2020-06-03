@@ -51,28 +51,28 @@ Added K210 BSP folder to BF directory (lib/main/RISCV_K210/bsp)
 * Edit make/mcu/MAIXBIT.mk
 * Fix the INCLUDE_DIRS to point to the .h files for bsp/include, drivers/include, added $(ROOT)/src/main/target/$(TARGET) (to make target.h visible)
 
-![](https://github.com/GaloisInc/betaflight/blob/capstone-port/capstone/docs/Images/port_process/Port5.png)
+![](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/port_process/Port5.png)
 
 * Add DEVICE_FLAGS to point to RISCV_K210, added TARGET_FLAGS to point to MAIXBIT
 
-![](https://github.com/GaloisInc/betaflight/blob/capstone-port/capstone/docs/Images/port_process/Port6.png)
+![](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/port_process/Port6.png)
 
 * Fix MCU_FLASH_SIZE to reflect correct size..it was 128 bytes before but it should be 16384 bytes which is 16MB
 
-![](capstone/docs/Images/port_process/Port7.png)
+![](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/port_process/Port7.png)
 
 * Add logic for RISCV_K210 section in src/main/platform.h
 * This will include the API header files (list is still incomplete)
 * It defines the MCU selection
 
-![](https://github.com/GaloisInc/betaflight/blob/capstone-port/capstone/docs/Images/port_process/Port8.png)
+![](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/port_process/Port8.png)
 
 * Rename file lib/main/RISCV_K210/bsp/include/platform.h to platform_k210.h
 
 * Add to file lib/main/RISCV_K210/bsp/include/platform_k210.h
 * Define RISCVK210
 
-![](https://github.com/GaloisInc/betaflight/blob/capstone-port/capstone/docs/Images/port_process/Port9.png)
+![](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/assets/k210_images/port_process/Port9.png)
 
 
 
