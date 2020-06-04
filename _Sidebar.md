@@ -10,7 +10,7 @@
 
 # Betaflight Organization
 
-## [Betaflight Foldrer Structure](https://github.com/GaloisInc/betaflight/wiki/Betaflight-Repo-Map)
+## [Betaflight Root Directory](https://github.com/GaloisInc/betaflight/wiki/Betaflight-Root-Directory)
 
 ### [Makefile](https://github.com/GaloisInc/betaflight/wiki/Modifying-the-Makefile)
 
