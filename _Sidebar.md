@@ -56,6 +56,8 @@
 
 * [Probing with Unity](https://github.com/GaloisInc/betaflight/wiki/Probing-with-Unity)
 
+* [LEDs for testing](https://github.com/GaloisInc/betaflight/wiki/Testing-Using-LEDs)
+
 # Kendryte Links
 
 * [Kendryte's GitHub](https://github.com/kendryte)
