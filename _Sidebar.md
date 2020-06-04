@@ -10,6 +10,7 @@
 * [Documentation, Schematic, SDK](https://kendryte.com/downloads/)
 * [Unofficial Memory Map for K210](https://github.com/laanwj/k210-sdk-stuff/blob/master/doc/memory_map.md)
 * [Flash Memory Datasheet on MaixBit](http://www.elm-tech.com/en/products/spi-flash-memory/gd25lq128/gd25lq128.pdf)
+* [Kendryte K210 Datasheet](https://s3.cn-north-1.amazonaws.com.cn/dl.kendryte.com/documents/kendryte_standalone_programming_guide_20190311144158_en.pdf)
 
 # Port Process
 
