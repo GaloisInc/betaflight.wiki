@@ -17,7 +17,7 @@ This folder contains microcontroller-specific libraries for each type of control
 It contains most of the makefiles that are part of the MAKEFILE_LIST. More on [MAKEFILE_LIST](https://ftp.gnu.org/old-gnu/Manuals/make-3.80/html_node/make_17.html).
 Each Makefile is intented to provide different SRC files and provide the spec for sets of configurations.
 
-### ./src:
+### src:
 
 The source directory contains anything that it is related to the functionality of betaflight. The tree structure looks like this: 
 
