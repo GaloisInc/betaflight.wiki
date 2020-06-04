@@ -1,6 +1,6 @@
 * [Home](./Home)
 
-* [Lastest Changes](https://github.com/GaloisInc/betaflight/wiki/Chnage-Log:)
+* [Lastest Changes](https://github.com/GaloisInc/betaflight/wiki/Change-Log:)
 
 # Getting Started with K210
 
