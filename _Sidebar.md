@@ -12,7 +12,7 @@
 
 ## [Betaflight Root Directory](https://github.com/GaloisInc/betaflight/wiki/Betaflight-Root-Directory)
 
-### [Makefile](https://github.com/GaloisInc/betaflight/wiki/Modifying-the-Makefile)
+### [Makefile](https://github.com/GaloisInc/betaflight/wiki/Makefle)
 
 ### [src](https://github.com/GaloisInc/betaflight/wiki/src-directory)
 
