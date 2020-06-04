@@ -8,11 +8,13 @@
 
 ### [src](https://github.com/GaloisInc/betaflight/wiki/Src-Folder)
 
-* [target.mk](https://github.com/GaloisInc/betaflight/wiki/Target.mk)
+* [src/main/<TARGET>/target.mk](https://github.com/GaloisInc/betaflight/wiki/Target.mk)
 
-* [target.h](https://github.com/GaloisInc/betaflight/wiki/Target.h)
+* [src/main/<TARGET>/target.h](https://github.com/GaloisInc/betaflight/wiki/Target.h)
 
-* [common_pre.h](https://github.com/GaloisInc/betaflight/wiki/Common_pre.h)
+* [src/main/<TARGET>/common_pre.h](https://github.com/GaloisInc/betaflight/wiki/Common_pre.h)
+
+* [src/link/riscv_flash_k210.ld](https://github.com/GaloisInc/betaflight/wiki/Overview-of-the-lib-directory)
 
 ### [make](https://github.com/GaloisInc/betaflight/wiki/Overview-of-the-make-directory)
 
@@ -21,6 +23,8 @@
 * [source.mk](https://github.com/GaloisInc/betaflight/wiki/source.mk)
 
 * [targets.mk](https://github.com/GaloisInc/betaflight/wiki/targets.mk)
+
+
 
 ### [lib](https://github.com/GaloisInc/betaflight/wiki/Overview-of-the-lib-directory)
 
