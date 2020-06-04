@@ -4,7 +4,24 @@
 
 # Betaflight Organization
 
-* [Betaflight Repo Map](https://github.com/GaloisInc/betaflight/wiki/Betaflight-Repo-Map)
+## [Betaflight Foldrer Structure](https://github.com/GaloisInc/betaflight/wiki/Betaflight-Repo-Map)
+
+### [src](https://github.com/GaloisInc/betaflight/wiki/Src-Folder)
+
+* [target.mk](https://github.com/GaloisInc/betaflight/wiki/Target.mk)
+
+* [target.h](https://github.com/GaloisInc/betaflight/wiki/Target.h)
+
+* [common_pre.h](https://github.com/GaloisInc/betaflight/wiki/Common_pre.h)
+
+### Make folder
+
+* [RISCV_K210.mk](https://github.com/GaloisInc/betaflight/wiki/RISCV_K210.mk)
+
+* [source.mk](https://github.com/GaloisInc/betaflight/wiki/source.mk)
+
+* [targets.mk](https://github.com/GaloisInc/betaflight/wiki/targets.mk)
+
 
 # Kendryte Links
 
@@ -56,20 +73,9 @@
 
 
 
-  * [Src Folder](https://github.com/GaloisInc/betaflight/wiki/Src-Folder)
 
-    * [target.mk](https://github.com/GaloisInc/betaflight/wiki/Target.mk)
 
-    * [target.h](https://github.com/GaloisInc/betaflight/wiki/Target.h)
 
-    * [common_pre.h](https://github.com/GaloisInc/betaflight/wiki/Common_pre.h)
-
-  * Make folder
-    * [RISCV_K210.mk](https://github.com/GaloisInc/betaflight/wiki/RISCV_K210.mk)
-
-    * [source.mk](https://github.com/GaloisInc/betaflight/wiki/source.mk)
-
-    * [targets.mk](https://github.com/GaloisInc/betaflight/wiki/targets.mk)
 
 # General 
 
