@@ -28,7 +28,15 @@
 
 ### [lib](https://github.com/GaloisInc/betaflight/wiki/Overview-of-the-lib-directory)
 
-* [RISCV_K210]
+* [RISCV_K210]()
+
+## Port Process
+
+* [K210 Maixbit Port Process Documentation](./K210-Maixbit-Port-Process-Documentation)
+
+* [PG](https://github.com/GaloisInc/betaflight/wiki/Modifying-the-Parameter-Groups)
+
+* [PG Config Flow](./PG-Config-Flow)
 
 # Kendryte Links
 
@@ -48,11 +56,7 @@
 
 * [Kendryte K210 SDK](https://github.com/kendryte/kendryte-standalone-sdk)
 
-# Port Process
 
-* [K210 Maixbit Port Process Documentation](./K210-Maixbit-Port-Process-Documentation)
-
-* [PG Config Flow](./PG-Config-Flow)
 
 # Getting Started with K210
 
