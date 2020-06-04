@@ -2,7 +2,7 @@
 
 Betaflight is a large open-source software project that supports dozens of flight controllers. The project has been around for years, with thousands of commits from hundreds of volunteer developers. Because of the sheer scale of the project the Betaflight structure is complex, and can take some time to become familiar with.
 
-The purpose of this page is to give the user a general understanding of what can be found where within the repo. 
+The purpose of this page is to give the user a general understanding of Betaflight root structure. 
 
 ## docs: 
 
