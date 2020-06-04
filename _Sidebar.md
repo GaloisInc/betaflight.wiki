@@ -6,6 +6,8 @@
 
 ## [Betaflight Foldrer Structure](https://github.com/GaloisInc/betaflight/wiki/Betaflight-Repo-Map)
 
+### [Makefile] (https://github.com/GaloisInc/betaflight/wiki/Modifying-the-Makefile)
+
 ### [src](https://github.com/GaloisInc/betaflight/wiki/Src-Folder)
 
 * [src/main/<TARGET>/target.mk](https://github.com/GaloisInc/betaflight/wiki/Target.mk)
@@ -23,8 +25,6 @@
 * [source.mk](https://github.com/GaloisInc/betaflight/wiki/source.mk)
 
 * [targets.mk](https://github.com/GaloisInc/betaflight/wiki/targets.mk)
-
-
 
 ### [lib](https://github.com/GaloisInc/betaflight/wiki/Overview-of-the-lib-directory)
 
