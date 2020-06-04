@@ -1,22 +1,35 @@
 * [Home](./Home)
 
-* [Change Log](https://github.com/GaloisInc/betaflight/wiki/Chnage-Log:)
-----
+* [Lastest Changes](https://github.com/GaloisInc/betaflight/wiki/Chnage-Log:)
+
+# Betaflight Organization
+
+* [Betaflight Repo Map](https://github.com/GaloisInc/betaflight/wiki/Betaflight-Repo-Map)
+
 # Kendryte Links
 
 * [Kendryte's GitHub](https://github.com/kendryte)
+
 * [K210 Demo Examples](https://github.com/kendryte/kendryte-standalone-demo)
+
 * [Kendryte RISCV Toolchain](https://github.com/kendryte/kendryte-gnu-toolchain)
+
 * [Documentation, Schematic, SDK](https://kendryte.com/downloads/)
+
 * [Unofficial Memory Map for K210](https://github.com/laanwj/k210-sdk-stuff/blob/master/doc/memory_map.md)
+
 * [Flash Memory Datasheet on MaixBit](http://www.elm-tech.com/en/products/spi-flash-memory/gd25lq128/gd25lq128.pdf)
+
 * [Kendryte K210 Datasheet](https://s3.cn-north-1.amazonaws.com.cn/dl.kendryte.com/documents/kendryte_standalone_programming_guide_20190311144158_en.pdf)
+
 * [Kendryte K210 SDK](https://github.com/kendryte/kendryte-standalone-sdk)
 
 # Port Process
 
 * [K210 Maixbit Port Process Documentation](./K210-Maixbit-Port-Process-Documentation)
+
 * [PG Config Flow](./PG-Config-Flow)
+
 # Getting Started with K210
 
 * [How to setup Kendryte RISC V GNU Compiler Toolchain (Ubuntu)](./How-to-setup-Kendryte-RISC-V-GNU-Compiler-Toolchain-(Ubuntu))
@@ -26,7 +39,9 @@
 # Debug
 
 * [Debugging Serial Output with Minicom](./Debugging-Serial-Output-with-Minicom)
+
 * [Using JTAG and OpenOCD](https://github.com/GaloisInc/betaflight/wiki/Using-20-Pin-JTAG-and-OpenOCD)
+
 * [Probing with Unity](https://github.com/GaloisInc/betaflight/wiki/Probing-with-Unity)
 
 # Betaflight Specific
@@ -39,7 +54,7 @@
 
 * [Test Coverage](https://github.com/betaflight/betaflight/blob/master/docs/development/TestCoverage.md)
 
-* [Betaflight Repo Map](https://github.com/GaloisInc/betaflight/wiki/Betaflight-Repo-Map)
+
 
   * [Src Folder](https://github.com/GaloisInc/betaflight/wiki/Src-Folder)
 
@@ -59,9 +74,11 @@
 # General 
 
 * [Useful Linux and Git Commands](./Useful-Linux-and-Git-Commands)
+
 * [Programming Embedded Systems](https://www.oreilly.com/library/view/programming-embedded-systems/0596009836/ch04.html)
 
 # RISC-V 
 
 * [RISC-V Assembler Reference](https://rv8.io/asm.html)
+
 * [RISC-V Assembly Programmer's Manual](https://github.com/riscv/riscv-asm-manual/blob/master/riscv-asm.md)
