@@ -14,14 +14,13 @@
 
 * [common_pre.h](https://github.com/GaloisInc/betaflight/wiki/Common_pre.h)
 
-### Make folder
+### [Make folder](https://github.com/GaloisInc/betaflight/wiki/Overview-of-the-make-directory)
 
 * [RISCV_K210.mk](https://github.com/GaloisInc/betaflight/wiki/RISCV_K210.mk)
 
 * [source.mk](https://github.com/GaloisInc/betaflight/wiki/source.mk)
 
 * [targets.mk](https://github.com/GaloisInc/betaflight/wiki/targets.mk)
-
 
 # Kendryte Links
 
