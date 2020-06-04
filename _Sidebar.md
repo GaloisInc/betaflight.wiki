@@ -14,7 +14,7 @@
 
 ### [Makefile](https://github.com/GaloisInc/betaflight/wiki/Modifying-the-Makefile)
 
-### [src](https://github.com/GaloisInc/betaflight/wiki/Src-Folder)
+### [src](https://github.com/GaloisInc/betaflight/wiki/src-directory)
 
 * [src/main/<TARGET>/target.mk](https://github.com/GaloisInc/betaflight/wiki/Target.mk)
 
