@@ -19,7 +19,7 @@ Contains dfuse-pack python utility . Dfu-util - Device Firmware Upgrade Utilitie
 
 Betaflight’s primary code related to drivers,peripherals and setup. It is probably the folder that developers will visit most often to add, remove and configure. 
 
-* **`src/config`**: Contains source code for initial configuration of the flight controller. Much of this code is run directly after the flight controller is powered up, and handles initialization of configuration settings prior to flight. Several key files are:
+* **`src/main/config`**: Contains source code for initial configuration of the flight controller. Much of this code is run directly after the flight controller is powered up, and handles initialization of configuration settings prior to flight. Several key files are:
 
   * Config.c - general configuration
 
@@ -27,15 +27,15 @@ Betaflight’s primary code related to drivers,peripherals and setup. It is prob
 
   * Config_streamer.c - primarily writing the configurations to flash and verifying the CRC checks
 
-* **`src/drivers`**: Contains source code for all of Betaflight’s drivers, including software and peripheral hardware drivers.
+* **`src/main/drivers`**: Contains source code for all of Betaflight’s drivers, including software and peripheral hardware drivers.
 
-* **`src/fc`**: Short for ‘flight controller’, this folder contains flight-critical code responsible for keeping the drone airborne. A key file within this folder is init.c, which is responsible for the flight controller’s boot procedure.
+* **`src/main/fc`**: Short for ‘flight controller’, this folder contains flight-critical code responsible for keeping the drone airborne. A key file within this folder is init.c, which is responsible for the flight controller’s boot procedure.
 
-* **`src/pg`**: Short for ‘parameter groups’, this folder contains code for each of Betaflight’s ‘parameter groups’. Parameter groups is a data structure in Betaflight to store (and at a later point transfer) firmware configuration data.” For more details see [parametergroup.md](https://github.com/betaflight/betaflight/blob/master/docs/development/ParameterGroups.md).
+* **`src/main/pg`**: Short for ‘parameter groups’, this folder contains code for each of Betaflight’s ‘parameter groups’. Parameter groups is a data structure in Betaflight to store (and at a later point transfer) firmware configuration data.” For more details see [parametergroup.md](https://github.com/betaflight/betaflight/blob/master/docs/development/ParameterGroups.md).
 
-* **`src/startup`**: Contains startup (.s) files for Betaflight-supported microcontrollers. These are files used to boot the microcontroller, and put it into the correct state for program execution. startup_riscv_k210.s, found at the top of the folder, is the startup file for the K210 microcontroller. Generally, developers shouldn’t need to alter anything in the startup files, these are written and provided by the manufacturer.
+* **`src/main/startup`**: Contains startup (.s) files for Betaflight-supported microcontrollers. These are files used to boot the microcontroller, and put it into the correct state for program execution. startup_riscv_k210.s, found at the top of the folder, is the startup file for the K210 microcontroller. Generally, developers shouldn’t need to alter anything in the startup files, these are written and provided by the manufacturer.
 
-* **`src/target`**: This is another folder developers will visit quite often. Within this folder there is a sub-folder for each flight control board (AKA flight controller) that is supported by Betaflight. We created the ‘MAIXBIT’ <TARGET> folder for our RISC-V board. Within each board’s folder there are (at least) the same three files:
+* **`src/main/target/<TARGET>`**: This is another folder developers will visit quite often. Within this folder there is a sub-folder for each flight control board (AKA flight controller) that is supported by Betaflight. We created the ‘MAIXBIT’ <TARGET> folder for our RISC-V board. Within each board’s folder there are (at least) the same three files:
   * Target.c 
   * [Target.h](https://github.com/GaloisInc/betaflight/wiki/Target.h)
   * [Target.mk](https://github.com/GaloisInc/betaflight/wiki/Target.mk)
