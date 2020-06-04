@@ -1,5 +1,5 @@
 ## 05/31/20
-*Nik*
+*Nik* Cosmetic Touches
 - Modified riscv_flash_k210.ld, 
   - modified address for the EEPROM config, added a PROVIDE() for the __config_start and __config_end
   - moved the pg_registry after .finit_array
