@@ -2,6 +2,12 @@
 
 * [Lastest Changes](https://github.com/GaloisInc/betaflight/wiki/Chnage-Log:)
 
+# Getting Started with K210
+
+* [How to setup Kendryte RISC V GNU Compiler Toolchain (Ubuntu)](./How-to-setup-Kendryte-RISC-V-GNU-Compiler-Toolchain-(Ubuntu))
+
+* [Building  a Demo Binary and Flashing K210 Using the Kflash Utility](./Building--a-Demo-Binary-and-Flashing-K210-Using-the-Kflash-Utility)
+
 # Betaflight Organization
 
 ## [Betaflight Foldrer Structure](https://github.com/GaloisInc/betaflight/wiki/Betaflight-Repo-Map)
@@ -57,14 +63,6 @@
 * [Kendryte K210 Datasheet](https://s3.cn-north-1.amazonaws.com.cn/dl.kendryte.com/documents/kendryte_standalone_programming_guide_20190311144158_en.pdf)
 
 * [Kendryte K210 SDK](https://github.com/kendryte/kendryte-standalone-sdk)
-
-
-
-# Getting Started with K210
-
-* [How to setup Kendryte RISC V GNU Compiler Toolchain (Ubuntu)](./How-to-setup-Kendryte-RISC-V-GNU-Compiler-Toolchain-(Ubuntu))
-
-* [Building  a Demo Binary and Flashing K210 Using the Kflash Utility](./Building--a-Demo-Binary-and-Flashing-K210-Using-the-Kflash-Utility)
 
 # Debug
 
