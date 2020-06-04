@@ -36,7 +36,7 @@
 
 * [RISCV_K210]()
 
-## Port Process
+# Port Process
 
 * [K210 Maixbit Port Process Documentation](./K210-Maixbit-Port-Process-Documentation)
 
@@ -47,6 +47,14 @@
 * [Configuration Files](https://github.com/GaloisInc/betaflight/wiki/Setting-Up-the-Configuration-Files)
 
 * [SPI](https://github.com/GaloisInc/betaflight/wiki/SPI)
+
+# Debug
+
+* [Debugging Serial Output with Minicom](./Debugging-Serial-Output-with-Minicom)
+
+* [Using JTAG and OpenOCD](https://github.com/GaloisInc/betaflight/wiki/Using-20-Pin-JTAG-and-OpenOCD)
+
+* [Probing with Unity](https://github.com/GaloisInc/betaflight/wiki/Probing-with-Unity)
 
 # Kendryte Links
 
@@ -66,15 +74,7 @@
 
 * [Kendryte K210 SDK](https://github.com/kendryte/kendryte-standalone-sdk)
 
-# Debug
-
-* [Debugging Serial Output with Minicom](./Debugging-Serial-Output-with-Minicom)
-
-* [Using JTAG and OpenOCD](https://github.com/GaloisInc/betaflight/wiki/Using-20-Pin-JTAG-and-OpenOCD)
-
-* [Probing with Unity](https://github.com/GaloisInc/betaflight/wiki/Probing-with-Unity)
-
-# Betaflight Specific
+# From Betaflight
 
 * [ParameterGroups](https://github.com/betaflight/betaflight/blob/master/docs/development/ParameterGroups.md)
 
@@ -83,12 +83,6 @@
 * [Configuration Format](https://github.com/betaflight/betaflight/blob/master/docs/development/Configuration%20Format.md)
 
 * [Test Coverage](https://github.com/betaflight/betaflight/blob/master/docs/development/TestCoverage.md)
-
-
-
-
-
-
 
 # General 
 
