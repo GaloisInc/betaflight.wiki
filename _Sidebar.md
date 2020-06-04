@@ -38,6 +38,8 @@
 
 * [PG Config Flow](./PG-Config-Flow)
 
+* [Configuration Files] (https://github.com/GaloisInc/betaflight/wiki/Setting-Up-the-Configuration-Files)
+
 # Kendryte Links
 
 * [Kendryte's GitHub](https://github.com/kendryte)
