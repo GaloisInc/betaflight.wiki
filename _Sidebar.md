@@ -46,6 +46,8 @@
 
 * [Configuration Files](https://github.com/GaloisInc/betaflight/wiki/Setting-Up-the-Configuration-Files)
 
+* [SPI](https://github.com/GaloisInc/betaflight/wiki/SPI)
+
 # Kendryte Links
 
 * [Kendryte's GitHub](https://github.com/kendryte)
