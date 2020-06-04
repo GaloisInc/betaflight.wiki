@@ -6,7 +6,7 @@
 
 ## [Betaflight Foldrer Structure](https://github.com/GaloisInc/betaflight/wiki/Betaflight-Repo-Map)
 
-### [Makefile] (https://github.com/GaloisInc/betaflight/wiki/Modifying-the-Makefile)
+### [Makefile](https://github.com/GaloisInc/betaflight/wiki/Modifying-the-Makefile)
 
 ### [src](https://github.com/GaloisInc/betaflight/wiki/Src-Folder)
 
