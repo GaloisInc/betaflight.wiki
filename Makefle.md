@@ -49,14 +49,13 @@ The name for the file is the MCU that is on the board. In our example was Kendry
 
 The 3 files are target.c, target.h, target.mk. In `target.mk` we need only line on the top of target.mk `<TARGET_MCU>_TARGETS  += $(TARGET)` . In our example we named it `RISCV_K210_TARGETS  += $(TARGET)`. This will add the board's mcu in the list of targets.
 
-### 6. Create a folder with the TARGET_MCU name
+### 6. Create an empty folder with the TARGET_MCU name in `lib/main`
 
-In our case we had RISCV_K210. Later, we will revisit that folder and add the SDK files.
+In our case we had RISCV_K210 as TARGET_MCU. Later, we will revisit that folder and add the SDK files.
 
-### 7.Modify `source.mk` that defines specific source files
+### 7.Modify `source.mk` that defines common  source files
 
-That way we can toggle what files are compiled and linked, starting with only main.c and the board specific drivers included in the `lib/main/<TARGET_MCU>` directory and sourced from TARGET_MCU.mk (or potentially in target.mk as well)
-
+That way we can toggle what files are compiled and linked, starting with only main.c as a common source and the board specific drivers included in the `lib/main/<TARGET_MCU>` directory, and sourced from TARGET_MCU.mk (or potentially in target.mk as well).
 
 ```
 # ---------------------------------------------- +
