@@ -1,3 +1,36 @@
+## 05/31/20
+*Nik*
+- Modified riscv_flash_k210.ld, 
+  - modified address for the EEPROM config, added a PROVIDE() for the __config_start and __config_end
+  - moved the pg_registry after .finit_array
+- MAIXBIT/target.h 
+  - changed the TARGET_BOARD_IDENTIFIER to "MAIX"
+  - changed the USBD_PRODUCT_STRING to "MAIX"
+  - removed block comments
+  - added USE_RISCV_K210 for the RISCV PG entry
+- MAIXBIT/target.mk 
+  - removed the commented target_src since it is already in the target_mcu.mk
+-MAIXBIT/target.c 
+  - added a little blink led function that gets called in main for demo purposes
+- src/config/config_eeprom.c 
+  - uncommented and added the crc start and end values in the correct order
+  - modified the print in the writeSettingsToEEPROM function
+  - size in KB , CRC Check value added, reg->address was direfferanced 
+- src/config/config_streamer.c
+  - config_streamer_init , added an if clause for RISCV, and if true initializes the flash, gets the device id
+  - config_streamer_finish , added a RISCV_K210 clause since our device neither flushes nor locks
+- k210_unt_tests
+  - Added a new folder and a source file with tests for flash testing 
+  - created two functions that run the tests for config and for flash in the test runner
+
+## 05/27/20
+*Nik*
+- Merged code between Rubens code and capstone port
+- modified source.mk, added a RISCV section for COMMON_SRC
+- in the same block added a clause for if TEST if not test add main.c else dont because the unit tests have their own main.c
+- target_mcu.mk , added capstone_print.c in target_src
+- k210 unit test folder, in Makefile removed commented blocks, removed vpath calls , removed src directories that were not used
+
 ## 05/23/20
 *Ruben*
 - Renamed riscv_flash_k210_128k.ld to riscv_flash_k210.ld 
