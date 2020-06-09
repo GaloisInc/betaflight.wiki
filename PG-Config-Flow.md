@@ -1,8 +1,6 @@
 This document will describe the flow for initializing, reading/writing to flash, and validating the config file. The config file will store the parameter group values for the board. The
 config file will be stored in presistant memory so it can load config settings of board at every boot.
 
-NOTE: This document is not complete - still work in progress. 
-
 1. in init.c - pgReset
 which eventually calls pgResetInstance
 pgResetInstance will reset all pg - in the pg template not flash
