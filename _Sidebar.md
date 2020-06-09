@@ -48,7 +48,7 @@
 
 * [SPI](https://github.com/GaloisInc/betaflight/wiki/SPI)
 
-* [Capstone How-To Port](https://github.com/GaloisInc/betaflight/wiki/Capstone-How-To-Port)
+* [Capstone How-To Port](https://github.com/GaloisInc/betaflight/blob/capstone-port/docs/Capstone%20How-To%20Port)
 
 # Debug
 
