@@ -83,26 +83,4 @@ set spi clk rate
    * f. from readEEPROM will call resumeRxPwmPpmSignal from rx.c, which which will resume pwm or ppm, then return to readEEPROM
    * g. from readEEPROM will return success variable (from loadEEPROM), return to init function in init.c
 7. Assign success (returned from readEEPROM) to the bool variable readSuccess.
-8. init function in init.c: if (!readSuccess || !isEEPROMVersionValid() || strncasecmp(systemConfig()->boardIdentifier, TARGET_BOARD_IDENTIFIER, sizeof(TARGET_BOARD_IDENTIFIER))) {
-
-OLD STUFF
--------------------------------------------------------------
-6. from writeConfigToEEPROM in config_eeprom.c - will call loadEEPROMFromExternalFlash in config_eeprom.c
-   * a. read flash from the starting address
-      * a.1. return to writeConfigToEEPROM in config_eeprom.c
-   * b. which calls config_streamer which calls a bunch of functions (still work in progress to document)
-
-7. from writeConfigToEEPROM in config_eeprom.c - will call isEEPROMVersionValid in config_eeprom.c
-   * a. compare the EEPROM_CONF_VERSION with the eeprom conf version from inside the config that was loaded from the 
-     flash
-      * a.1 if no match then stop app
-   * b. from writeConfigToEEPROM in config_eeprom.c - will call isEEPROMStructureValid in config_eeprom.c
-      * b.1. Scan the EEPROM config. Returns true if the config is valid.
-      * b.2. if not valid then stop app
-   * c. if both EEPROM_CONF_VERSION  and isEEPROMStructureValid true then return writeUnmodifiedConfigToEEPROM in 
-     config.c
-
-
-
--------------------- remaining is completing the write flash (still work in progress to document)
-
+8. init function in init.c: if (!readSuccess || !isEEPROMVersionValid() || strncasecmp(systemConfig()->boardIdentifier, TARGET_BOARD_IDENTIFIER, sizeof(TARGET_BOARD_IDENTIFIER)))
