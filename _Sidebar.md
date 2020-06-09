@@ -48,6 +48,8 @@
 
 * [SPI](https://github.com/GaloisInc/betaflight/wiki/SPI)
 
+* [Capstone How-To Port](https://github.com/GaloisInc/betaflight/wiki/Capstone-How-To-Port)
+
 # Debug
 
 * [Debugging Serial Output with Minicom](./Debugging-Serial-Output-with-Minicom)
