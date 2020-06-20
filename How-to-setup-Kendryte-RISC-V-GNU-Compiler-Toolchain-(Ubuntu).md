@@ -2,7 +2,7 @@
 
 `sudo apt-get install autoconf automake autotools-dev curl libmpc-dev libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo gperf libtool patchutils bc zlib1g-dev libexpat-dev`
 
-## Get the gnu-toolchain
+## Clone the toolchain
 
 `git clone --recursive https://github.com/kendryte/kendryte-gnu-toolchain`
 
