@@ -1,6 +1,6 @@
 ## Editing the Makefiles
 
-These are the basic changes that need to be done in the root Makefile and leaf Makefiles for building your project. 
+These are the basic changes that need to be done in the root directory Makefile and leaf Makefiles for building your project. 
 
 It is expected some familiarity with GNU Makefiles. If not this is a good place to start [GNU Makefiles](https://www.gnu.org/software/make/manual/html_node/Introduction.html)
 
