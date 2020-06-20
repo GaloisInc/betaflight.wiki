@@ -27,3 +27,5 @@ If /opt/ does not exist `mkdir /opt`
 * `cd kendryte-gnu-toolchain`
 * `./configure --prefix=/opt/kendryte-toolchain --with-cmodel=medany --with-arch=rv64imafc --with-abi=lp64f`
 * In no errors then type `make -j8`
+
+It might take some time to build the executables
